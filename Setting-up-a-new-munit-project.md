@@ -1,6 +1,3 @@
-Setting up a new project
--------------------------
-
 ### 1. Run config
 
 From inside your project directory...
