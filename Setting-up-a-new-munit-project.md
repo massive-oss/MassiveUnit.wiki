@@ -1,17 +1,3 @@
-The munit build tool makes working with unit tests easier and quicker.
-
-Running munit from the command line
--------------------------
-
-To check that the tool is installed
-
-    haxelib run munit
-
-This should display summary help information for all the commands. We recommend using the inbuilt help for detailed usage and instructions
-
-    haxelib run munit help <command>
-
-
 Setting up a new project
 -------------------------
 
