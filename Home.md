@@ -32,4 +32,4 @@ More information
 *    [[Setting up a new munit project]]
 *    [[Generating Test Classes]]
 *    [[Compiling and running tests]]
-*    [[Running a pre-compiled test]]
+*    [[How munit tool works]]
