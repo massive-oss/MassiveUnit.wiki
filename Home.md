@@ -30,3 +30,6 @@ This should display summary help information for all the commands. We recommend 
 More information
 
 *    [[Setting up a new munit project]]
+*    [[Generating the TestSuite]]
+*    [[Compiling and running tests]]
+*    [[Running a pre-compiled test]]
