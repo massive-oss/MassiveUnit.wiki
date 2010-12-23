@@ -52,6 +52,22 @@ To specify an alternate browser  use the -browser flag
 
     haxelib run munit test -browser FireFox;
 
-### NOTE: There is currently a bug running swf and js tests in Safari on OSX (due to nekoserver injecting header information into the body of html and js files)
+### Known Issues
+
+## Running swf and js tests in Safari 
+There is currently a bug which prevents tests being run in the Safari browser for js, swf and swf9 platforms. The bug seems to relate to the nekotools server injecting header information into the body of html and js files.
+
+## Running tests under Windows 7 (possibly XP too)
+
+When executing the tests using the command line tool on windows, you can occasionally receive the following fatal error:
+
+**Fatal error in gc: Bad stack base in GC_register_my_thread_inner**
+
+This appears to be an issue with a third party library NekoVM is using and is unfortunately beyond our control.
+
+Further information:
+http://haxe.1354130.n2.nabble.com/neko-fatal-error-in-gc-td4272564.html
+http://haxe.1354130.n2.nabble.com/Bad-stack-base-in-GC-register-my-thread-inner-td5623216.html
+
 
  .
