@@ -66,8 +66,7 @@ When executing the tests using the command line tool on windows, you can occasio
 This appears to be an issue with a third party library NekoVM is using and is unfortunately beyond our control.
 
 Further information:
-http://haxe.1354130.n2.nabble.com/neko-fatal-error-in-gc-td4272564.html
-http://haxe.1354130.n2.nabble.com/Bad-stack-base-in-GC-register-my-thread-inner-td5623216.html
 
+* [[http://haxe.1354130.n2.nabble.com/neko-fatal-error-in-gc-td4272564.html]]
+* [[http://haxe.1354130.n2.nabble.com/Bad-stack-base-in-GC-register-my-thread-inner-td5623216.html]]
 
- .
