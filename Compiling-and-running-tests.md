@@ -52,12 +52,12 @@ To specify an alternate browser  use the -browser flag
 
     haxelib run munit test -browser FireFox;
 
-### Known Issues
+## Known Issues
 
-## Running swf and js tests in Safari 
+### Running swf and js tests in Safari 
 There is currently a bug which prevents tests being run in the Safari browser for js, swf and swf9 platforms. The bug seems to relate to the nekotools server injecting header information into the body of html and js files.
 
-## Running tests under Windows 7 (possibly XP too)
+### Running tests under Windows 7 (possibly XP too)
 
 When executing the tests using the command line tool on windows, you can occasionally receive the following fatal error:
 
