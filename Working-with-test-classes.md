@@ -118,3 +118,18 @@ This ensures that the munit build tool ignores other classes (such as Mock objec
 		}
 
 	}
+
+
+
+### Testing a single method
+
+If you compile your test runner with the -debug flag (standard hxml flag) then Munit will only run tests that have the @TestDebug metadata. This is an easy way to run a single test during development.
+
+	@Test
+	@TestDebug
+	public function testExample():Void
+	{
+		Assert.isTrue(true);
+	}
+
+Note: this is only available from version 0.9.1.0
