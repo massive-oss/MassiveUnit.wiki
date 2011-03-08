@@ -16,3 +16,19 @@ For detailed help run
 
     haxelib run munit help gen
 
+
+### Filtering a subset of test classes
+
+By default the gen task adds all test classes within the src directory to the TestSuite.hx
+
+To only compile a specific class or package use the filter option
+
+    -filter [String]
+
+For example
+
+    haxelib run munit gen -filter ExampleTest
+    haxelib run munit gen -filter com.example.ExampleTest
+    haxelib run munit gen -filter com.example
+
+Note: This is only available from version 0.9.1.0
