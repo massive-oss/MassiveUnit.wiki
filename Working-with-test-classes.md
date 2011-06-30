@@ -123,7 +123,12 @@ This ensures that the munit build tool ignores other classes (such as Mock objec
 
 ### Testing a single method
 
-If you compile your test runner with the -debug flag (standard hxml flag) then Munit will only run tests that have the @TestDebug metadata. This is an easy way to run a single test during development.
+1. Compile your test runner with the testDebug compiler flag
+	-D testDebug
+
+If you add testDebug as a compiler flag to your test runner build then Munit will only run tests that have the @TestDebug metadata. This is an easy way to run a single test during development.
+
+1. Set the @TestDebug flag on a test
 
 	@Test
 	@TestDebug
@@ -132,4 +137,10 @@ If you compile your test runner with the -debug flag (standard hxml flag) then M
 		Assert.isTrue(true);
 	}
 
-Note: this is only available from version 0.9.1.0
+2. Compile TestMain with the testDebug flag
+
+	-main TestMain
+	-D testDebug
+	...
+
+Note: As of 0.9.1.1 this replaces the use of the default haxe -debug compiler flag
