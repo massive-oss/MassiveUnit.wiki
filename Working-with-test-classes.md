@@ -125,8 +125,7 @@ This ensures that the munit build tool ignores other classes (such as Mock objec
 
 If you add testDebug as a compiler flag to your test runner build then Munit will only run tests that have the @TestDebug metadata. This is an easy way to run a single test during development.
 
-1. Set the @TestDebug flag on a test
-
+First, Set the @TestDebug flag on a test
 
 	@Test
 	@TestDebug
@@ -134,13 +133,12 @@ If you add testDebug as a compiler flag to your test runner build then Munit wil
 	{
 		Assert.isTrue(true);
 	}
-	
-2. Compile TestMain with the testDebug flag
 
+Second, Compile TestMain with the testDebug flag
 
 	-main TestMain
 	-D testDebug
 	...
-	
+
 
 Note: As of 0.9.1.1 this replaces the use of the default haxe -debug compiler flag
