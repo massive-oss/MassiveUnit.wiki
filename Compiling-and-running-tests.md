@@ -13,9 +13,9 @@ The **test** command is the main command used when developing with unit tests to
 
 By default this command uses the settings from the .munit settings in the project so you don't need to specify anything.
 
-Alternatively you can specify a single target within the build file through a -[platform] flag. Valid options are -swf, -swf9, -neko and -js
+Alternatively you can specify a single target within the build file through a -[platform] flag. Valid options are -swf-neko and -js. If testing both flash 8 and flash 9+ targets you can target one only using -swf8 and -swf9.
 
-    haxelib run munit test -swf9
+    haxelib run munit test -swf
 
 
 To use this command outside a munit project you can also specify manual paths to the hxml, bin, src and report paths you are working with.
@@ -44,13 +44,19 @@ It also launches flash and javascript test applications via your default browser
 It saves junit style generated reports into the report directory on completion. 
 
 
+
 ### Browser Settings
 
 By default munit run uses the default browser to launch swf and js targets
 
 To specify an alternate browser  use the -browser flag
 
-    haxelib run munit test -browser FireFox;
+    haxelib run munit test -browser FireFox
+
+To keep the browser window open after the tests are finished use the -keep-browser-alive flag
+
+    haxelib run munit test -keep-browser-alive
+
 
 ## Known Issues
 
