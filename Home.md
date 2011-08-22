@@ -16,6 +16,8 @@ And if you'd like to test say, just the JavaScript and ActionScript 3.0 targets
 
 A useful tip is to add an alias for munit to you terminal or cmd prompt to save you typing `haxelib run munit ..` each time.
 
+    alias munit="haxelib run munit"
+
 MUnit Testing Framework
 ---------------------------------
 
