@@ -3,11 +3,11 @@ Welcome to the MassiveUnit wiki!
 Quick Start Guide
 ---------------------------------
 
-> mkdir ExampleProject
-> cd ExampleProject
-> haxelib install munit
-> haxelib run munit config
-> haxelib run munit test
+    > mkdir ExampleProject
+    > cd ExampleProject
+    > haxelib install munit
+    > haxelib run munit config
+    > haxelib run munit test
 
 munit testing framework
 ---------------------------------
