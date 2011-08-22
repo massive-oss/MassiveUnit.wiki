@@ -12,7 +12,7 @@ Run the following commands to install munit, configure it for a project and then
 
 And if you'd like to test just JavaScript and ActionScript 3.0
 
-   > haxelib run munit test -js -as3
+    > haxelib run munit test -js -as3
 
 MUnit Testing Framework
 ---------------------------------
