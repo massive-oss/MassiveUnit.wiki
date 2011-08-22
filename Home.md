@@ -3,9 +3,9 @@ Welcome to the MassiveUnit wiki!
 Quick Start Guide
 ---------------------------------
 
+    > haxelib install munit
     > mkdir ExampleProject
     > cd ExampleProject
-    > haxelib install munit
     > haxelib run munit config
     > haxelib run munit test
 
