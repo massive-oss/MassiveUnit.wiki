@@ -43,7 +43,7 @@ This file contains the settings defined through config.  It uses a simple name/v
 
 This is a stub hxml file for building the tests. By default it will be generated for you when you run "munit config" and includes targets for all platforms officially supported by munit. You can edit it as necessary.
 
-**Note** that the naming of the _target_ in <target>_test.<type> filename should not be changed as it's used by munit to identify what it's running.
+**Note** that the naming of the _target_ in `<target>_test.<type>` filename should not be changed as it's used by munit to identify what it's running.
 
     # Flash 9+
     -main TestMain
