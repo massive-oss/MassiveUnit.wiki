@@ -2,6 +2,7 @@ Welcome to the MassiveUnit wiki!
 
 Quick Start Guide
 ---------------------------------
+Run the following commands to install munit, configure it for a project and then run some example tests for all supported platforms.
 
     > haxelib install munit
     > mkdir ExampleProject
@@ -9,7 +10,11 @@ Quick Start Guide
     > haxelib run munit config
     > haxelib run munit test
 
-munit testing framework
+And if you'd like to test just JavaScript and ActionScript 3.0
+
+   > haxelib run munit test -js -as3
+
+MUnit Testing Framework
 ---------------------------------
 
 munit uses haXe metadata to execute test cases at runtime. To create a new test case, simply create an empty class and use the following metadata syntax:
@@ -23,7 +28,7 @@ munit uses haXe metadata to execute test cases at runtime. To create a new test 
 
 For detailed information on TestCase metadata see  **[[Working with test classes]]**
 
-munit build tool
+MUnit Build Tool
 ------------------------
 
 The munit build tool makes working with unit tests easier and quicker.
