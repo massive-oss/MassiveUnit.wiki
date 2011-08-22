@@ -10,7 +10,7 @@ Run the following commands to install munit, configure it for a project and then
     > haxelib run munit config
     > haxelib run munit test
 
-And if you'd like to test just JavaScript and ActionScript 3.0
+And if you'd like to test say, just the JavaScript and ActionScript 3.0 targets
 
     > haxelib run munit test -js -as3
 
