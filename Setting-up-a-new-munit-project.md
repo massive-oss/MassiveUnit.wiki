@@ -41,37 +41,43 @@ This file contains the settings defined through config.  It uses a simple name/v
 
 ### test.hxml
 
-This is a stub hxml file for building the tests. By default it includes targets for all platforms officially supported by munit.
+This is a stub hxml file for building the tests. By default it will be generated for you when you run "munit config" and includes targets for all platforms officially supported by munit. You can edit it as necessary.
 
-	# Flash 9+
-	-main TestMain
-	-cp test
-	-lib munit
-	-swf9 bin/main_test.swf
+**Note** that the naming of the _target_ in <target>_test.<type> filename should not be changed as it's used by munit to identify what it's running.
 
-	--next
+    # Flash 9+
+    -main TestMain
+    -cp src
+    -cp test
+    -lib munit
+    -swf-version 9
+    -swf bin/as3_test.swf
 
-	#Flash 8
-	-main TestMain
-	-cp test
-	-lib munit
-	-swf bin/main8_test.swf
+    --next
 
-	--next
+    #Flash 8
+    -main TestMain
+    -cp src
+    -cp test
+    -lib munit
+    -swf-version 8
+    -swf bin/as2_test.swf
+   
+    --next
 
-	# JavaScript
-	-main TestMain
-	-cp test
-	-lib munit
-	-js bin/main_test.js
+    # JavaScript
+    -main TestMain
+    -cp test
+    -lib munit
+    -js bin/js_test.js
 
-	--next
+    --next
 
-	# Neko
-	-main TestMain
-	-cp test
-	-lib munit
-	-neko bin/main_test.n
+    # Neko
+    -main TestMain
+    -cp test
+    -lib munit
+    -neko bin/neko_test.n
 
 
 ### TestMain.hx
