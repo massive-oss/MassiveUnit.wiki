@@ -14,9 +14,15 @@ And if you'd like to test say, just the JavaScript and ActionScript 3.0 targets
 
     > haxelib run munit test -js -as3
 
-A useful tip is to add an alias for munit to you terminal or cmd prompt to save you typing `haxelib run munit ..` each time.
+A useful tip is to add a shortcut for munit to you terminal or cmd prompt to save you typing `haxelib run munit ..` each time. On OSX add an alias:
 
     alias munit="haxelib run munit"
+
+On Windows create a `munit.bat` file with the following contents 
+
+    haxelib run munit %*
+
+and make sure the folder which contains it is under your PATH environment variable.
 
 MUnit Testing Framework
 ---------------------------------
