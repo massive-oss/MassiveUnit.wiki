@@ -20,7 +20,7 @@ This ensures that the munit build tool ignores other classes (such as Mock objec
 	
 	...
 	
-	@Test("Async")
+	@AsyncTest
 	public function testAsyncExample(asyncFactory:AsyncFactory):Void
 	{
 		var handler:Dynamic = asyncFactory.createHandler(this, onTestAsyncExampleComplete, 300);
@@ -105,7 +105,7 @@ This ensures that the munit build tool ignores other classes (such as Mock objec
 			Assert.isTrue(true);
 		}
 	
-		@Test("Async")
+		@AsyncTest
 		public function testAsyncExample(asyncFactory:AsyncFactory):Void
 		{
 			var handler:Dynamic = asyncFactory.createHandler(this, onTestAsyncExampleComplete, 300);
