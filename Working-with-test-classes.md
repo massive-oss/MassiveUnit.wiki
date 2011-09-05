@@ -4,7 +4,7 @@ Test classes should always end with 'Test.hx'
 
 	ExampleTest.hx
 
-This ensures that the munit build tool ignores other classes (such as Mock objects) when generating the TestSuite.
+This ensures that the munit build tool only picks up test classes when generating the TestSuite.
 
 ### Test
 
@@ -54,6 +54,18 @@ This ensures that the munit build tool ignores other classes (such as Mock objec
 	public function tearDown():Void
 	{
 	}
+
+### Ignoring a Test
+
+	@Ignore("Runs too slow, needs optimised") @Test
+	public function testExample():Void
+	{
+		Assert.isTrue(true);
+	}
+
+Sometimes you want to temporarily disable a test. Methods annotated with `@Test` that are also annotated with `@Ignore` will not be executed as tests. `@Ignore` takes an optional explanation of why the test was disabled. This can be useful for reporting and when returning to these later.
+
+The default `PrintClient` will log ignored tests with a comma (`,`) and include the number of ignored tests in the final statistics. If you wish to see a more complete list of tests that have been ignored, pass "true" to the `PrintClient` constructor (you'll find this in your `TestMain.hx`) and the results will then include a list of ignored tests along with any explanation provided in the `@Ignore` annotation.
 
 
 ### Full Example
