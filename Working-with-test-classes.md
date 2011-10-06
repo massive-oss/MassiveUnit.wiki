@@ -135,22 +135,16 @@ The default `PrintClient` will log ignored tests with a comma (`,`) and include 
 
 ### Testing a single method
 
-If you add testDebug as a compiler flag to your test runner build then Munit will only run tests that have the @TestDebug metadata. This is an easy way to run a single test during development.
-
-First, Set the @TestDebug flag on a test
+If you just want to target one or a couple of tests while debugging then mark them up with a `@TestDebug` tag
 
 	@Test
 	@TestDebug
 	public function testExample():Void
-	{
-		Assert.isTrue(true);
-	}
 
-Second, Compile TestMain with the testDebug flag
+and then run your tests as before but this time add the `-debug` flag. For example:
 
-	-main TestMain
-	-D testDebug
-	...
+        > haxelib run munit test -as3 -debug 
 
+This will run only those tests marked with '@TestDebug'.
 
-Note: As of 0.9.1.1 this replaces the use of the default haxe -debug compiler flag
+Under the hood this adds both `testDebug` and `debug` compiler flags to the build. The former is just for munit and should not be used in your own code. The latter is a common one used for enabling debugging logic so feel free to use it for this purpose.
