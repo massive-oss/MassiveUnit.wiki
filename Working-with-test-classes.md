@@ -145,6 +145,6 @@ and then run your tests as before but this time add the `-debug` flag. For examp
 
         > haxelib run munit test -as3 -debug 
 
-This will run only those tests marked with '@TestDebug'.
+This will run only those tests marked with `@TestDebug`.
 
 Under the hood this adds both `testDebug` and `debug` compiler flags to the build. The former is just for munit and should not be used in your own code. The latter is a common one used for enabling debugging logic so feel free to use it for this purpose.
