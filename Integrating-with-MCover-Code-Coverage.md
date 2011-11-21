@@ -1,0 +1,43 @@
+## What is MCover
+
+MCover is a code coverage tool that generates coverage reports for your test classes.
+
+See [https://github.com/massiveinteractive/MassiveCover] for more information
+
+## Compiling with code coverage
+
+As of 0.9.2.0, MUnit has integrated support for MCover. To include coverage in your test reports, add the '-coverage' flag to the test command.
+    
+    haxelib run munit test -coverage
+    
+## Upgrading from older versions (pre 0.9.2.0)
+
+To run coverage on older MUnit projects requires an update to both the .munit config and the TestMain.hx file in the current project.
+
+*    Add target source path(s) to .munit classPaths
+*    Add conditional #MCOVER flag in TestMain to use mcover's MCoverPrintClient.
+
+
+#### Step 1.
+
+Run
+
+    haxelib run munit config
+
+And specify one or more target classPath(s)
+
+#### Step 2.
+
+Update the following in test/TestMain.hx:
+
+    var runner:TestRunner = new TestRunner(new PrintClient())
+
+With
+
+    #if MCOVER
+        var client = new massive.mcover.munit.client.MCoverPrintClient();
+    #else
+        var client = new RichPrintClient(true);
+    #end
+    var runner:TestRunner = new TestRunner(client); 
+
