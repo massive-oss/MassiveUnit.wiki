@@ -58,4 +58,6 @@ More information
 *    [[Setting up a new munit project]]
 *    [[Generating Test Classes]]
 *    [[Compiling and running tests]]
+*    [[Integrating with MCover Code Coverage]]
+
 
