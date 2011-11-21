@@ -2,17 +2,23 @@
 
 From inside your project directory...
 
-
     haxelib run munit config
 
-### 2. Specify your custom test paths
+### 2. Specify your project settings
 
 This will configure the current directory for munit. It will prompt you for some basic information such as 
 
     test src dir (defaults to 'test') : 
     bin dir (defaults to 'bin') : 
     report dir (defaults to 'report') : 
-    hxml file (defaults to test.hxml) : 
+    hxml file (defaults to 'test.hxml') : 
+    class paths (defaults to 'src') : 
+
+**Alternatively, you can set the project configuration file from an external source**
+
+This approach is ideal for CI environments/
+
+    haxelib run munit config -file [path/to/file.txt]
 
 
 This command will generate the specified paths (if they don't exist already).
@@ -38,6 +44,8 @@ This file contains the settings defined through config.  It uses a simple name/v
     bin=bin
     report=report
     hxml=test.hxml
+    classPaths=src
+
 
 ### test.hxml
 
