@@ -1,3 +1,17 @@
+## 1. Generating stub test classes
+
+The create command is used to generate a stub test class (and stub target classes if they don't already exist
+
+For example:
+
+    haxelib run munit create com.FooTest
+    haxelib run munit create -for com.Foo
+    haxelib run munit create com.FooBarTest -for com.Foo
+
+**Note:** This is only available from version 0.9.2.0
+
+## 2. Generating the main test runner classes
+
 The gen command is used to create and update the test runner classes.
 
 The 'gen' task is used to create and update the test runner classes. The  first time this command runs it will generate a **TestMain**, **TestSuite** and **ExampleTest** class in the test src directory provided. On subsequent runs it will only update the **TestSuite** with all the test files in the src directory so not to overwrite any customisation in **TestMain** or **test.hxml** build file.
@@ -31,4 +45,4 @@ For example
     haxelib run munit gen -filter com.example.ExampleTest
     haxelib run munit gen -filter com.example
 
-Note: This is only available from version 0.9.1.0
+**Note:** This is only available from version 0.9.1.0
