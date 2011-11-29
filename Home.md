@@ -61,8 +61,10 @@ More information
 *    [[Integrating with MCover Code Coverage]]
 
 
-Unsupported HaXe targets
+Building from source
 ------------------------
+
+For general usage developers should use releases installed via haxelib.
 
 A core goal of MUnit is to provide a cross platform unit testing framework across all HaXe targets, but at this point it officially supports only JavaScript, Flash (as2/as3) and Neko targets.
 
