@@ -14,13 +14,20 @@ In many cases the existing targets have functionality split between single threa
 
 ## Extending Core
 
-#### Test execution
+There are a number of steps that may be required to add support for a new targety
+
+#### 1. Add new target to core/test.hxml and core/build.hxml
+
+Simply append the hxml files with the new target to start compiling :)
+
+
+#### 2. Test execution
 
 TestRunner.run() may need to be updated to handle the execution thread on command line targets.
 
     massive.munit.TestRunner.run()
 
-#### Timers
+#### 3. Timers
 
 TestRunner also utilises massive.munit.util.Timer for Async tests (see summary below)
 
@@ -30,7 +37,7 @@ As each target is handled differently, this will need to be updated.
 
     massive.munit.util.Timer
 
-#### Reflection
+#### 4. Reflection
 
 MUnit relies heavily on reflection (Reflect) for identifying and executing tests at runtime. If there are target specific issues with reflection then the following classes may need target specific workarounds:
 
@@ -39,7 +46,7 @@ MUnit relies heavily on reflection (Reflect) for identifying and executing tests
     massive.munit.async.AsyncDelegate
     massive.munit.async.AsyncFactory
 
-#### Report Clients
+#### 5. Report Clients
 
 There are a number of default report clients that contain target specific logic for printing output:
 
@@ -80,12 +87,63 @@ The most basic support would require updates to PrintClient.print() and RichPrin
 
 ## Extending Tooling
 
-To be completed...
+The MUnit build tool must be updated to handle specific targets.
 
-* adding target type
-* updating test command
-* updating run command
+#### 1. Add a new TargetType
 
+In tool/massive/munit/Target.hx:
+
+    enum TargetType
+    {
+        as2;
+        as3;
+        js;
+        neko;
+    }
+
+
+#### 2. Update TestCommand
+
+    massive.munit.command.TestCommand
+
+This command is responsible for parsing the test.hxml file, extracting valid targets and compiling them. 
+
+*    extracts the types to test from the console (initialise)
+*    parsing and augmenting each target's compilation paramters in the test.hxml file (execute) 
+
+
+#### 3. Update RunCommand
+
+    massive.munit.command.RunCommand
+
+This command is responsible for determining which targets to run and creating the final test runner and report contents in the munit bin directory.
+
+There are a number of methods that may need to be supported including:
+
+*    getTargetTypes() extracts the types from the console arguments
+*    gatherTestRunnerFiles() determines which compiled outputs need to be copied into the munit testrunner bin directory
+*    generateTestRunnerPages() determines if target needs to run in browser or command line
+*    launchFile() and launchNeko() - responsible for launching the target applications
+*    execute() - responsible for coordinating all of the above
+
+
+#### 4. Update help contents
+
+    tool/template/help_*.txt
+
+Each command has corresponding inline help (haxelib run munit help [command]). These should be updated to reflect any additional targets
 
 
 ## Updating Example app
+
+Simply update the text.hxml and build.hxml file with the new target.
+Then run
+
+    haxelib run munit test
+
+to test all targets, or
+
+    haxelib run munit test -[target]
+
+to test new target in isolation.
+
