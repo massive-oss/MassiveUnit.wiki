@@ -73,4 +73,4 @@ Hopefully over time we can increase this set to include other common targets suc
 To get started, below are several resources for where to start... 
 
 *    [[Building MUnit from source]]
-*    [[Guide to supporting a new HaXe target]]
+*    [[Guide to adding supporting a new haxe target]]
