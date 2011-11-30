@@ -1,5 +1,3 @@
-This is a **DRAFT** Document
-
 There are three steps to adding support for a new target
 
 *   Support of target in core unit testing framework codebase
