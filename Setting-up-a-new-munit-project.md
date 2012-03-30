@@ -13,6 +13,10 @@ This will configure the current directory for munit. It will prompt you for some
     report dir (defaults to 'report') : 
     hxml file (defaults to 'test.hxml') : 
     class paths (defaults to 'src') : 
+    resources dir (optional, defaults to 'null') : 
+    templates dir (optional, defaults to 'null') : 
+
+Note: resources and templates are optional directories for overriding the default html templates used by the test-runner. See examples/02_customTemplates for more details.
 
 **Alternatively, you can set the project configuration file from an external source**
 
@@ -45,6 +49,8 @@ This file contains the settings defined through config.  It uses a simple name/v
     report=report
     hxml=test.hxml
     classPaths=src
+    resources=null
+    templates=null
 
 
 ### test.hxml
@@ -115,5 +121,4 @@ This is a test suite class that is generated each time the 'gen' or 'test' comma
 ### ExampleTest.hx
 
 This is an example test class to use as a template in your project. It includes all common metadata for setup and teardown methods, sync and async tests. See [[Working with Test Classes]] for more information
-
 
