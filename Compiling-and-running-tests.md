@@ -53,10 +53,11 @@ To specify an alternate browser  use the -browser flag
 
     haxelib run munit test -browser FireFox
 
-To keep the browser window open after the tests are finished use the -keep-browser-alive flag
+To close the browser window after the tests are finished use the `-kill-browser` flag
 
-    haxelib run munit test -keep-browser-alive
+    haxelib run munit test -kill-browser
 
+Note that this flag only works in browsers which allow javascript to close a browser window. Chrome allows this currently, Firefox does not.
 
 ## Known Issues
 
