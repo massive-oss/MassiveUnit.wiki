@@ -77,3 +77,14 @@ Further information:
 * [[http://haxe.1354130.n2.nabble.com/neko-fatal-error-in-gc-td4272564.html]]
 * [[http://haxe.1354130.n2.nabble.com/Bad-stack-base-in-GC-register-my-thread-inner-td5623216.html]]
 
+### HTTP POST causes Nekotools server to hang
+
+HTTPClients have been removed by default from the TestMain class due to the Nekotools server hanging after a certain amount of data has been sent to it (aggregated across all targets). This prevents tests being able to report back to the command line in real world sized test suites.
+
+See http://lists.motion-twin.com/pipermail/neko/2011-August/002913.html
+
+To re-enable junit and txt reports add the following line to the test runner instance in TestMain:
+
+    runner.addResultClient(new massive.munit.client.HTTPClient(new massive.munit.client.
+
+We're going to be shifting to use nodejs soon which will avoid this bug.
