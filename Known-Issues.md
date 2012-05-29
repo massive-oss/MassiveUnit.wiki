@@ -1,7 +1,3 @@
-### Running swf and js tests in Safari 
-
-There is currently a bug which prevents tests being run in the Safari browser for js, swf and swf9 platforms. The bug seems to relate to the nekotools server injecting header information into the body of html and js files.
-
 ### Running tests under Windows 7 (possibly XP too)
 
 When executing the tests using the command line tool on windows, you can occasionally receive the following fatal error:
@@ -33,3 +29,8 @@ We're going to be shifting to use nodejs soon which will avoid this bug.
 There is a bug in haxelib on osx that prevents exit codes > 0 from being returned by the haxelib process.
 
 See http://code.google.com/p/haxe/issues/detail?id=879 for more details
+
+
+### Running swf and js tests in Safari 
+
+There is currently a bug which prevents tests being run in the Safari browser for js, swf and swf9 platforms. The bug seems to relate to the nekotools server injecting header information into the body of html and js files.
