@@ -6,7 +6,7 @@ There is currently a bug which prevents tests being run in the Safari browser fo
 
 When executing the tests using the command line tool on windows, you can occasionally receive the following fatal error:
 
-**Fatal error in gc: Bad stack base in GC_register_my_thread_inner**
+`Fatal error in gc: Bad stack base in GC_register_my_thread_inner`
 
 This appears to be an issue with a third party library NekoVM is using and is unfortunately beyond our control.
 
