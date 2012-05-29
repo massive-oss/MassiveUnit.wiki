@@ -74,3 +74,16 @@ To get started, below are several resources for where to start...
 
 *    [[Building MUnit from source]]
 *    [[Guide to adding support for new haxe targets]]
+
+
+Known Issues
+------------------------
+
+There are a number of known platform specific issues that may prevent tests from running correctly.
+
+See [[Known Issues]] for more details on:
+
+* Running swf and js tests in Safari 
+* `Fatal Error in gc` under Windows 7 (possibly XP too)
+* HTTP POST causes Nekotools server to hang with JUnit reports 
+* `haxelib run munit test` doesn't return correct error code on OSX
