@@ -6,13 +6,13 @@ See [https://github.com/massiveinteractive/MassiveCover] for more information
 
 ## Compiling with code coverage
 
-> The easiest thing is to generate a new munit project in an empty directory and copy the generated TestMain across `haxelib run munit config`
-
 As of 0.9.2.0, MUnit has integrated support for MCover. To include coverage in your test reports, add the '-coverage' flag to the test command.
     
     haxelib run munit test -coverage
     
 ## Upgrading from older versions (pre 0.9.2.0)
+
+> The easiest thing is to generate a new munit project in an empty directory and copy the generated TestMain across `haxelib run munit config`
 
 To run coverage on older MUnit projects requires an update to both the .munit config and the TestMain.hx file in the current project.
 
