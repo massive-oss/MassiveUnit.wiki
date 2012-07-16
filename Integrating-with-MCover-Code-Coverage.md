@@ -31,13 +31,17 @@ And specify one or more target classPath(s)
 Update the following in test/TestMain.hx:
 
     var runner:TestRunner = new TestRunner(new PrintClient())
+    runner.addResultClient(httpClient);
 
 With
 
-    #if MCOVER
-        var client = new massive.mcover.munit.client.MCoverPrintClient();
-    #else
-        var client = new RichPrintClient(true);
-    #end
-    var runner:TestRunner = new TestRunner(client); 
+	#if MCOVER
+		var client = new m.cover.coverage.munit.client.MCoverPrintClient();
+		var httpClient = new HTTPClient(new m.cover.coverage.munit.client.MCoverSummaryReportClient());
+	#else
+		var client = new RichPrintClient();
+		var httpClient = new HTTPClient(new SummaryReportClient());
+	#end
 
+	var runner:TestRunner = new TestRunner(client);	
+	runner.addResultClient(httpClient);
