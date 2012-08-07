@@ -72,6 +72,69 @@ Sometimes you want to temporarily disable a test. Methods annotated with `@Test`
 The default `PrintClient` will log ignored tests with a comma (`,`) and include the number of ignored tests in the final statistics. If you wish to see a more complete list of tests that have been ignored, pass "true" to the `PrintClient` constructor (you'll find this in your `TestMain.hx`) and the results will then include a list of ignored tests along with any explanation provided in the `@Ignore` annotation.
 
 
+
+### Testing a single method
+
+If you just want to target one or a couple of tests while debugging then mark them up with a `@TestDebug` tag
+
+	@Test
+	@TestDebug
+	public function testExample():Void
+
+and then run your tests as before but this time add the `-debug` flag. For example:
+
+		> haxelib run munit test -as3 -debug 
+
+This will run only those tests marked with `@TestDebug`.
+
+Under the hood this adds both `testDebug` and `debug` compiler flags to the build. The former is just for munit and should not be used in your own code. The latter is a common one used for enabling debugging logic so feel free to use it for this purpose.
+
+
+### Platform specific tests
+
+
+If a platform specific test is wrapped in conditional compilation statements  (`#if .... #elseif ... #end`) then it will only execute in that target platform:
+
+	#if js
+	@Test
+	public function testExample()
+	{
+	   Assert.isTrue(true);
+	}
+	#end
+
+
+If the code is platform agnostic (I.e. Not using target specific APIs) you can also ignore that test for a single target and provide a description that will appear in the runner:
+
+	#if js @Ignore("Not supported in JS") #end
+	@Test
+	public function testExample():Void
+	{
+		Assert.isTrue(true);
+	}
+
+
+
+Finally, if an entire test class is wrapped in conditional statements then you will get compilation errors on other targets. To avoid this, just provide a stub class implementation for other platforms like the example below:
+
+	#if js
+	class SomeTest
+	{
+		public function new(){}
+
+		@Test
+		public function shouldFail()
+		{
+		   Assert.isTrue(true);
+		}
+	}
+	#else
+	class SomeTest
+	#end
+
+
+
+
 ### Full Example
 
 	package;
@@ -133,22 +196,12 @@ The default `PrintClient` will log ignored tests with a comma (`,`) and include 
 			Assert.isFalse(false);
 		}
 
+		#if js
+		@Test
+		public function testSinglePlatform()
+		{
+		   Assert.isTrue(true);
+		}
+		#end
+
 	}
-
-
-
-### Testing a single method
-
-If you just want to target one or a couple of tests while debugging then mark them up with a `@TestDebug` tag
-
-	@Test
-	@TestDebug
-	public function testExample():Void
-
-and then run your tests as before but this time add the `-debug` flag. For example:
-
-        > haxelib run munit test -as3 -debug 
-
-This will run only those tests marked with `@TestDebug`.
-
-Under the hood this adds both `testDebug` and `debug` compiler flags to the build. The former is just for munit and should not be used in your own code. The latter is a common one used for enabling debugging logic so feel free to use it for this purpose.
