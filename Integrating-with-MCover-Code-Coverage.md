@@ -2,7 +2,7 @@
 
 MCover is a code coverage tool that generates coverage reports for your test classes.
 
-See [https://github.com/massiveinteractive/MassiveCover] for more information
+See [MassiveCover](https://github.com/massiveinteractive/MassiveCover) for more information
 
 ## Compiling with code coverage
 
