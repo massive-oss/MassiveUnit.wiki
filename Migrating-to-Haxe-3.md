@@ -23,5 +23,5 @@ Please report any issues, or help patch the source – there are dedicated haxe-
 
 ### Migration tips
 
-# remove `import js.Dom` from generated TestMain
+- remove `import js.Dom` from generated TestMain
 
