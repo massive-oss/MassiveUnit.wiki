@@ -1,5 +1,3 @@
-Hi everyone,
-
 For those trying to run munit tests on the Haxe 3 RC, we have some haxe-3 compatible release candidates for munit and mcover and mlib. You will need all three installed for the munit tool chain to work correctly.
 
 
