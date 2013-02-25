@@ -1,11 +1,9 @@
 For those trying to run munit tests on the Haxe 3 RC, we have some haxe-3 compatible release candidates for munit and mcover and mlib. You will need all three installed for the munit tool chain to work correctly.
 
 
-Tagged releases:
+Compiled releases
 
-    https://github.com/massiveinteractive/MassiveLib/archive/2.0.0-rc.1.zip
-    https://github.com/massiveinteractive/MassiveUnit/archive/2.0.0-rc.1.zip
-    https://github.com/massiveinteractive/MassiveCover/archive/2.0.0-rc.1.zip
+- <http://ui.massive.com.au/haxe/haxe3-rc/>
 
 Or from source:
 
@@ -22,4 +20,3 @@ Please report any issues, or help patch the source – there are dedicated haxe-
 ### Migration tips
 
 - remove `import js.Dom` from generated TestMain
-
