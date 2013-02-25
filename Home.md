@@ -4,6 +4,9 @@ Quick Start Guide
 ---------------------------------
 Prerequisites: You'll need to have [Haxe installed with Neko](http://haxe.org/download).
 
+**For instructions for targeting Haxe 3 RC** - please refer to <https://github.com/massiveinteractive/MassiveUnit/wiki/Migrating-to-Haxe-3>
+
+
 Run the following commands to install munit, configure it for a project and then run some example tests for all supported platforms.
 
     > haxelib install munit
