@@ -24,6 +24,11 @@ This approach is ideal for CI environments/
 
     haxelib run munit config -file [path/to/file.txt]
 
+Or you can set each propert from the command line, for example:
+
+    haxelib run munit config -src path/to/test/src -bin path/to/bin -report path/to/report -hxml path/test.hxml -classPaths src,lib
+
+Any paths you don't set will use the defaults, unless they have already been set in which case they will not be changed.
 
 This command will generate the specified paths (if they don't exist already).
 
