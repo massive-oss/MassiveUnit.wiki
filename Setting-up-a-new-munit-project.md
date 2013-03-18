@@ -18,17 +18,18 @@ This will configure the current directory for munit. It will prompt you for some
 
 Note: resources and templates are optional directories for overriding the default html templates used by the test-runner. See *examples/02_customTemplates* for more details.
 
-**Alternatively, you can set the project configuration file from an external source**
+**Alternatively, you can set each property from the command line.**
 
-This approach is ideal for CI environments/
+This approach is ideal for CI environments.
 
-    haxelib run munit config -file [path/to/file.txt]
-
-Or you can set each propert from the command line, for example:
-
-    haxelib run munit config -src path/to/test/src -bin path/to/bin -report path/to/report -hxml path/test.hxml -classPaths src,lib
+    haxelib run munit config -src test/src -bin path/bin -report path/report -hxml path/test.hxml -classPaths path/src, path/lib
 
 Any paths you don't set will use the defaults, unless they have already been set in which case they will not be changed.
+
+You can also set the project configuration file from an external source.
+
+    haxelib run munit config -file path/to/file.txt
+
 
 This command will generate the specified paths (if they don't exist already).
 
@@ -126,4 +127,3 @@ This is a test suite class that is generated each time the 'gen' or 'test' comma
 ### ExampleTest.hx
 
 This is an example test class to use as a template in your project. It includes all common metadata for setup and teardown methods, sync and async tests. See [[Working with Test Classes]] for more information
-
