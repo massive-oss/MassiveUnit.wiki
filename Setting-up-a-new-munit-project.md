@@ -18,7 +18,7 @@ This will configure the current directory for munit. It will prompt you for some
 
 Note: resources and templates are optional directories for overriding the default html templates used by the test-runner. See *examples/02_customTemplates* for more details.
 
-**Alternatively, you can set each property from the command line.**
+##### Alternatively, you can set each property from the command line
 
 This approach is ideal for CI environments.
 
@@ -26,7 +26,7 @@ This approach is ideal for CI environments.
 
 Any paths you don't set will use the defaults, unless they have already been set in which case they will not be changed.
 
-You can also set the project configuration file from an external source.
+##### You can also set the project configuration file from an external source
 
     haxelib run munit config -file path/to/file.txt
 
