@@ -8,7 +8,7 @@ Existing target specific logic is handled by inbuilt compilation flags (flash, j
 
 In many cases the existing targets have functionality split between single threaded (js, flash) and multithreaded (neko) implementations for executing tests and pushing output (to console or on screen). 
 
-**NOTE:** The easiest thing is probably to do a search for 'is neko' to highlight target specific branching based on conditional compilation flags 
+**NOTE:** The easiest thing is probably to do a search for 'if neko' to highlight target specific branching based on conditional compilation flags 
 
 ## Extending Core
 
