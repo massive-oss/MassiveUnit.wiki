@@ -12,7 +12,7 @@ In many cases the existing targets have functionality split between single threa
 
 ## Extending Core
 
-There are a number of steps that may be required to add support for a new targety
+There are a number of steps that may be required to add support for a new target
 
 #### 1. Add new target to core/test.hxml and core/build.hxml
 
