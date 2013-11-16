@@ -14,7 +14,7 @@ In many cases the existing targets have functionality split between single threa
 
 There are a number of steps that may be required to add support for a new target
 
-#### 1. Add new target to core/test.hxml and core/build.hxml
+#### 1. Add new target to tool/test.hxml and tool/build.hxml
 
 Simply append the hxml files with the new target to start compiling :)
 
