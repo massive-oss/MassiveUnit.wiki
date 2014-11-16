@@ -12,7 +12,7 @@ First, it's assumed you have a Haxe project open in IntelliJ which has already b
     ![screen shot 2014-11-17 at 9 14 38 am](https://cloud.githubusercontent.com/assets/56844/5063529/8dc417ae-6e3e-11e4-8040-08251253b545.png)
 1. Select the `+` button and choose `Run External Tool`.
 1. In the External Tools window select the `+` button.
-1. Fill in the Edit Tool window like below (insert which target you want to test in the Parameters), make sure to call the group `munit`
+1. Fill in the Edit Tool window as shown below, making sure to insert the path to your haxelib executable and which target(s) you want to test in the Parameters. Also ensure to select/call the group `munit`.
 
     ![screen shot 2014-11-17 at 9 27 38 am](https://cloud.githubusercontent.com/assets/56844/5063478/4c6fe1cc-6e3c-11e4-8da5-b10a56352cc4.png)
 1. You can add entries here for each test target
