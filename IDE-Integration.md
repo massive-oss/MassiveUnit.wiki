@@ -1,4 +1,4 @@
-# InteliJ
+# IntelliJ
 
 While direct integration is planned, for now you can run munit via a run configuration which launches an external tool. Here's how.
 
@@ -26,5 +26,17 @@ First, it's assumed you have a Haxe project open in IntelliJ which has already b
 1. Finally select the new run configuration and run it.
 
     ![screen shot 2014-11-17 at 9 38 19 am](https://cloud.githubusercontent.com/assets/56844/5063523/6f114034-6e3e-11e4-914f-dd89a4baebf0.png)
+
+# FlashDevelop
+
+You can run munit as a pre/post build or run command:
+
+    cmd /c haxelib run munit test
+
+It is possible to view the test results inside FlashDevelop:
+
+    cmd /c haxelib run munit test -browser flashdevelop
+
+Note that by default the embedded browser may behave like IE8 so you'll want to [force IE to be the latest version](http://weblog.west-wind.com/posts/2011/May/21/Web-Browser-Control-Specifying-the-IE-Version).
 
 
