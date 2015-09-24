@@ -43,13 +43,11 @@ It also launches flash and javascript test applications via your default browser
 
 It saves junit style generated reports into the report directory on completion. 
 
-
-
 ### Browser Settings
 
 By default munit run uses the default browser to launch swf and js targets
 
-To specify an alternate browser  use the -browser flag
+To specify an alternate browser use the -browser flag
 
     haxelib run munit test -browser FireFox
 
@@ -59,12 +57,23 @@ To close the browser window after the tests are finished use the `-kill-browser`
 
 Note that this flag only works in browsers which allow javascript to close a browser window. Chrome allows this currently, Firefox does not.
 
+### Timeout settings
+
+By default there is a 30s timeout for tests; this duration can be modified using `-timeout <seconds>` flag:
+
+    haxelib run munit test -timeout 60
+
+When specifying a (valid) custom timeout, munit will print out:
+
+    Running tests with <custom timeout> seconds timeout.
+
+
 ## Known Issues
 
 There are a number of known platform specific issues that may prevent tests from running correctly.
 
 * Running swf and js tests in Safari 
 * "Fatal Error in gc" under Windows 7 (possibly XP too)
-* HTTP POST causes Nekotools server to hang
+* HTTP POST causes Nekotools server to hang (**fixed in 2.1.2**)
 
 See [[Known Issues]] for more details
