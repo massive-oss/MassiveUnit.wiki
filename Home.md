@@ -27,7 +27,7 @@ On Windows create a `munit.bat` file with the following contents
 
     haxelib run munit %*
 
-and make sure the folder which contains it is under your PATH environment variable.
+and make sure the folder which contains it is under your PATH environment variable. On Windows you can typically place the .bat file in the same folder as `haxe.exe`.
 
 MUnit Testing Framework
 ---------------------------------
@@ -88,5 +88,5 @@ See [[Known Issues]] for more details on:
 
 * Running swf and js tests in Safari 
 * `Fatal Error in gc` under Windows 7 (possibly XP too)
-* HTTP POST causes Nekotools server to hang with JUnit reports 
+* HTTP POST causes Nekotools server to hang with JUnit reports (**fixed in 2.1.2**)
 * `haxelib run munit test` doesn't return correct error code on OSX
