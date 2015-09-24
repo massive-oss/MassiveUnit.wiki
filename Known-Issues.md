@@ -22,3 +22,15 @@ See http://code.google.com/p/haxe/issues/detail?id=879 for more details
 ### Running swf and js tests in Safari 
 
 There is currently a bug which prevents tests being run in the Safari browser for js, swf and swf9 platforms. The bug seems to relate to the nekotools server injecting header information into the body of html and js files.
+
+
+### HTTP POST causes Nekotools server to hang (fixed in 2.1.2)
+
+There were 2 main issues causing munit to hang:
+
+- when too many errors were being printed by the compiler,
+- when reaching a number of tests and using the JUnit report client.
+
+Those issues have been fixed in release 2.1.2.
+
+
