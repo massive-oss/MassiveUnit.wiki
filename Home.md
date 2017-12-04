@@ -32,7 +32,7 @@ and make sure the folder which contains it is under your PATH environment variab
 MUnit Testing Framework
 ---------------------------------
 
-munit uses haXe metadata to execute test cases at runtime. To create a new test case, simply create an empty class and use the following metadata syntax:
+munit uses Haxe metadata to execute test cases at runtime. To create a new test case, simply create an empty class and use the following metadata syntax:
 
 	@Test
 	public function testExample():Void
@@ -69,7 +69,7 @@ Building from source
 
 For general usage developers should use releases installed via haxelib.
 
-A core goal of MUnit is to provide a cross platform unit testing framework across all HaXe targets, but at this point it officially supports only JavaScript, Flash (as2/as3) and Neko targets.
+A core goal of MUnit is to provide a cross platform unit testing framework across all Haxe targets, but at this point it officially supports only JavaScript, Flash (as2/as3) and Neko targets.
 
 Hopefully over time we can increase this set to include other common targets such as cpp, php and node.js. We welcome contributors for these additional targets.
 
