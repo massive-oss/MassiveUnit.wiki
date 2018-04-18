@@ -6,6 +6,7 @@ Prerequisites: You'll need to have [Haxe installed with Neko](http://haxe.org/do
 
 **For instructions for targeting Haxe 3 RC** - please refer to <https://github.com/massiveinteractive/MassiveUnit/wiki/Migrating-to-Haxe-3>
 
+### Installation
 
 Run the following commands to install munit, configure it for a project and then run some example tests for all supported platforms.
 
@@ -18,6 +19,8 @@ Run the following commands to install munit, configure it for a project and then
 And if you'd like to test say, just the JavaScript and ActionScript 3.0 targets
 
     > haxelib run munit test -js -as3
+
+### munit alias
 
 A useful tip is to add a shortcut for munit to you terminal or cmd prompt to save you typing `haxelib run munit ..` each time. On OSX add an alias:
 
@@ -63,6 +66,12 @@ More information
 *    [[Compiling and running tests]]
 *    [[Integrating with MCover Code Coverage]]
 
+
+"Easter egg"
+
+You can run browser tests directly inside FlashDevelop or HaxeDevelop by specifying `-browser flashdevelop`
+
+     > munit test -js -browser flashdevelop
 
 Building from source
 ------------------------
