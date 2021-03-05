@@ -8,12 +8,13 @@ This ensures that the munit build tool only picks up test classes when generatin
 
 ### Test
 
-	@Test
-	public function testExample():Void
-	{
-		Assert.isTrue(true);
-	}
-
+```haxe
+@Test
+public function testExample():Void
+{
+	Assert.isTrue(true);
+}
+```
 ### Async Test
 
 	import massive.munit.util.Timer;
